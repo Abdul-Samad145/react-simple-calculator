@@ -1,12 +1,40 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🧮 Calculator Web App : 
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+📌 About the Project :
+
+A responsive calculator web application built using React.
+
+Designed with a clean UI to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
+
+Focused on practicing React fundamentals, component-based structure, and handling user interactions.
+
+Fully responsive – works on desktop, tablet, and mobile screens.
+
+✨ Features : 
+
+Perform basic math operations: ➕ Addition, ➖ Subtraction, ✖ Multiplication, ➗ Division.
+
+Clear button to reset the input.
+
+Responsive design for all devices.
+
+Built with React functional components and state management using useState.
+
+What I Learned ? 
+
+How to structure a project with React components.
+
+Using useState to manage input and results.
+
+Handling button clicks and updating state dynamically.
+
+Applying responsive design principles with CSS
+
+
+<img width="1899" height="913" alt="Screenshot 2025-09-04 002347" src="https://github.com/user-attachments/assets/063daa31-9109-41a8-9f66-97a552fd3fd4" />
+
